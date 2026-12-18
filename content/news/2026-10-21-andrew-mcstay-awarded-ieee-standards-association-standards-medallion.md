@@ -8,7 +8,7 @@ legacy: true
 
 Professor Andrew (Andy) McStay, Director of the Emotional AI Lab, has been awarded the IEEE Standards Association Standards Medallion. The award recognises his leadership in standardising emulated empathy in AI, and its citation covers foundational scholarship, regulatory engagement and public education.
 
-The Medallion is IEEE SA’s award for major contributions to standards development. Only a handful are given each year, and recipients usually come from engineering fields such as Ethernet, power systems and robotics. This year’s award reflects a growing recognition that AI systems which simulate emotion and empathy need technical standards of their own.
+The Medallion is IEEE SA’s award for major contributions to standards development. Recipients usually come from engineering fields such as Ethernet, power systems and robotics. This year’s award reflects a growing recognition that AI systems which simulate emotion and empathy need technical standards of their own.
 
 Andy chaired the working group behind IEEE 7014.1-2026, the international standard on emulated empathy in AI, which was approved in February 2026. The standard sets out ethical considerations for systems that read, simulate or respond to human emotion, from companion apps to customer service agents.
 
